@@ -13,5 +13,5 @@
 * [Ch13 - 平行化](https://github.com/Brady31027/python-design-pattern/wiki/%5BCleanCode%5D-Ch13---%E5%B9%B3%E8%A1%8C%E5%8C%96)
 * [Ch14 - 持續的精煉](https://github.com/Brady31027/python-design-pattern/wiki/%5BCleanCode%5D-Ch14---%E6%8C%81%E7%BA%8C%E7%9A%84%E7%B2%BE%E7%85%89)
 * [Ch15 - JUnit 內部結構](https://github.com/Brady31027/python-design-pattern/wiki/%5BCleanCode%5D-Ch15---JUnit-%E5%85%A7%E9%83%A8%E7%B5%90%E6%A7%8B)
-* [Ch16 重構 - SerialDate](https://github.com/Brady31027/python-design-pattern/wiki/%5BCleanCode%5D-Ch16---%E9%87%8D%E6%A7%8B-SerialDate)
+* [Ch16 - 重構 SerialDate](https://github.com/Brady31027/python-design-pattern/wiki/%5BCleanCode%5D-Ch16---%E9%87%8D%E6%A7%8B-SerialDate)
 * [Ch17 - 程式碼的氣味和啟發](https://github.com/Brady31027/python-design-pattern/wiki/%5BCleanCode%5D-Ch17---%E7%A8%8B%E5%BC%8F%E7%A2%BC%E7%9A%84%E6%B0%A3%E5%91%B3%E5%92%8C%E5%95%9F%E7%99%BC)
